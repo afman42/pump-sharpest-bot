@@ -148,7 +148,7 @@ runBot({
         if (h.cost_lamports + amount > 350000000n) continue;
       } else {
         if (slots <= 0) continue;
-        if (strong) amount = 100000000n;
+        if (strong) amount = 25000000n;
         else if (qualified.size < 22 && !bought.has(mint) && batch.slot - lastProbe >= 24
           && sig.buyers >= 3 && sig.net >= 0.15 && sig.growth >= 1.005 && sig.growth < 1.20 && sig.nearHigh >= 0.97) {
           amount = 25000000n; probe = true;

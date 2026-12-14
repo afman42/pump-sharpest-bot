@@ -16,7 +16,7 @@ node main.ts < replay.ndjson > replies.ndjson
 
 The harness supplies hello/batch/done NDJSON. The vendored SDK is copied byte-for-byte from the supplied kit; all strategy logic is original in `main.ts`.
 
-Entries start at 0.10 SOL. Profitable positions can add 0.08 SOL twice after further price advances. Qualifying liquid curves can receive 0.025 SOL participation probes until 22 distinct coins have filled at least 0.01 SOL on each side. Probe eligibility never overrides liquidity or buyer filters.
+Entries start at 0.025 SOL. Profitable positions can add 0.08 SOL twice after further price advances. Qualifying liquid curves can receive 0.025 SOL participation probes until 22 distinct coins have filled at least 0.01 SOL on each side. Probe eligibility never overrides liquidity or buyer filters.
 
 The bot reserves pending cash and transaction fees, honors every hello order and position cap, limits aggregate cost exposure to 2.4 SOL and holds at most eight positions. It estimates liquidation after curve fees, price impact and transaction fees. Whole-position exits include an 18% loss stop, a 15% trail after 25% appreciation, profit-lock steps, flow deterioration and slot-based timeouts. A 22% marked-equity drawdown permanently stops new entries and requests liquidation. Market gaps and execution latency can exceed these targets.
 
